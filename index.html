@@ -141,6 +141,7 @@
           <ul class="news-list">
             <li><span class="news-date">[2026/08]</span><span>Started Ph.D. in Computer Science at the University of Central Florida, joining the <a href="https://luqigroup.github.io/" target="_blank" rel="noreferrer">LUQI Group</a>.</span></li>
             <li><span class="news-date">[2026/05]</span><span>Accepted the <a href="https://ai.ucf.edu/ucf-institute-of-artificial-intelligence-ai-for-all-doctoral-fellowships/" target="_blank" rel="noreferrer">AI for All Doctoral Fellowship</a> from the UCF Institute of Artificial Intelligence (IAI).</span></li>
+            <li><span class="news-date">[2025/09]</span><span><b>rECG: A Guided Diffusion Framework for Remote Electrocardiography Reconstruction from Facial Video</b> accepted to IEEE IJCB 2025.</span></li>
             <li><span class="news-date">[2025/08]</span><span>Started as Research Assistant in Computer Science at the <a href="https://www.usf.edu/" target="_blank" rel="noreferrer">University of South Florida</a>.</span></li>
             <li><span class="news-date">[2025/06]</span><span><b>GRU-AUNet: A Domain Adaptation Framework for Contactless Fingerprint Presentation Attack Detection</b> accepted to the Silicon Valley Cybersecurity Conference (SVCC); received Best Paper Award.</span></li>
             <li><span class="news-date">[2025/03]</span><span>Completed M.S. in Computer Science at West Virginia University; thesis: <b>Deep Learning-Driven Biometric Security: Advancing Liveness Detection and Anti-Spoofing Techniques</b>.</span></li>
@@ -183,16 +184,17 @@
         <div class="research-item">
           <h3>Generative Models &amp; Remote Physiological Sensing</h3>
           <p class="research-summary">
-            Generative models for camera-based vital sign estimation from rPPG signals.
+            Generative models for contactless ECG/rPPG sensing from facial video.
           </p>
           <details class="research-details">
             <summary>More details</summary>
             <p class="research-body">
               I apply deep generative models to camera-based vital sign estimation and cardiovascular
-              feature analysis from remote photoplethysmography (rPPG) signals. In
-              <a href="#pub-rppg-sysdiagan">rPPG-SysDiAGAN</a>, I proposed a GAN with a multi-domain
-              discriminator to localize systolic and diastolic features in rPPG waveforms, improving both
-              interpretability and accuracy in contactless vital sign monitoring from video.
+              feature analysis from video. In <a href="#pub-recg">rECG</a>, I proposed a guided
+              diffusion framework (GEDM) to reconstruct ECG signals from facial video for contactless
+              cardiac monitoring. In <a href="#pub-rppg-sysdiagan">rPPG-SysDiAGAN</a>, I proposed a GAN
+              with a multi-domain discriminator to localize systolic and diastolic features in rPPG
+              waveforms, improving interpretability and accuracy in contactless vital sign monitoring.
             </p>
           </details>
         </div>
@@ -217,6 +219,21 @@
 
       <section id="publications">
         <h2>Publications</h2>
+
+        <div class="pub-entry" id="pub-recg">
+          <div class="pub-thumb">
+            <img src="assets/papers/recg-ijcb-2025.jpg" alt="rECG overview" loading="lazy" />
+          </div>
+          <div class="pub-info">
+            <a class="pub-title" href="https://doi.org/10.1109/IJCB65343.2025.11410969" target="_blank" rel="noreferrer">rECG: A Guided Diffusion Framework for Remote Electrocardiography Reconstruction from Facial Video</a>
+            <div class="pub-authors"><b>B. Adami</b>, N. Karimian, J. Dawson</div>
+            <div class="pub-venue">IEEE International Joint Conference on Biometrics (IJCB), 2025</div>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1109/IJCB65343.2025.11410969" target="_blank" rel="noreferrer">IEEE Xplore</a> /
+              <a href="https://scholar.google.com/scholar?q=rECG+A+Guided+Diffusion+Framework+for+Remote+Electrocardiography" target="_blank" rel="noreferrer">Google Scholar</a>
+            </div>
+          </div>
+        </div>
 
         <div class="pub-entry" id="pub-gru-aunet">
           <div class="pub-thumb">
@@ -339,6 +356,9 @@
         <div class="talk-item">
           <h3>Research Assistant</h3>
           <p><a href="https://www.usf.edu/" target="_blank" rel="noreferrer">University of South Florida</a> — Tampa, FL (August 2025–August 2026)</p>
+          <ul class="simple-list experience-bullets">
+            <li>Developed <a href="#pub-recg">rECG</a>, a guided diffusion framework for reconstructing ECG signals from facial video (IEEE IJCB 2025).</li>
+          </ul>
         </div>
         <div class="talk-item">
           <h3>Graduate Research Assistant</h3>
